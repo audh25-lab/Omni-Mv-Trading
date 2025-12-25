@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1766602712151,
+      "tag": "0000_famous_solo",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1766625077308,
+      "tag": "0001_futuristic_the_enforcers",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1766626603016,
+      "tag": "0002_old_cargill",
+      "breakpoints": true
+    }
+  ]
+}
